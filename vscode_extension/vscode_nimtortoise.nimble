@@ -22,10 +22,10 @@ proc initialNpmInstall() =
 
 # Tasks
 task main, "This compiles the vscode Nim extension":
-  exec "nim js --outdir:out --checks:on --sourceMap src/vscode_nimtortoise.nim"
+  exec "nim js --checks:on src/vscode_nimtortoise.nim"
 
 task release, "This compiles a release version":
-  exec "nim js -d:release -d:danger --outdir:out --checks:off --sourceMap src/vscode_nimtortoise.nim"
+  exec "nim js -d:release -d:danger --checks:off src/vscode_nimtortoise.nim"
 
 task vsix, "Build VSIX package":
   initialNpmInstall()
