@@ -1,6 +1,5 @@
 {
   "nimTortoise.maxNimsuggestProcesses": 2,
-  "nimTortoise.lsp.path": "/Users/dp/Desktop/software_libraries/nim_tortoise/langserver/bin/nimtortoise",
   "nimTortoise.lsp.trace.server": "verbose",
   "nimTortoise.nimbleAutoSetup": false,
   "nimTortoise.inlayHints.typeHints.enable": false,
